@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Joice Brito - Especialista em Bambuterapia, Massoterapia e Ventosaterapia. Atendimento personalizado para reestabelecer o equilíbrio do seu corpo e mente. Agende sua consulta em Salvador e região.">
+    <meta name="keywords" content="Massoterapia, Bambuterapia, Ventosaterapia, Joice Brito, Massagem Salvador, Bem-estar, Relaxamento, Dor muscular, Spa">
+    <meta name="author" content="Joice Brito">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Joice Brito | Massoterapia & Bem-Estar Premium">
+    <meta property="og:description" content="Recupere seu bem-estar com Bambuterapia, Massoterapia e Ventosaterapia personalizadas por Joice Brito.">
+    <meta property="og:image" content="assets/hero.png">
+
+    <title>Joice Brito | Massoterapia & Bem-Estar a Domicílio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="#" class="logo logo-img-wrapper">
+                <img src="assets/logo.jpg" alt="Joice Brito Massoterapeuta" class="header-logo">
+            </a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu de Navegação">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre Mim</a></li>
+                    <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+                    <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                    <li><a href="#agendamento" class="btn btn-primary btn-nav">Agendar Consulta</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <span class="hero-subtitle">Equilíbrio, Saúde & Relaxamento</span>
+                <h1 class="hero-title">O SPA de Luxo no Conforto do seu <span>Lar</span></h1>
+                <p class="hero-description">Atendimento especializado a domicílio. Levamos toda a estrutura de um SPA premium — maca aquecida, óleos nobres e musicoterapia — direto para a sua residência ou condomínio em Salvador e região.</p>
+                <div class="hero-actions">
+                    <a href="#servicos" class="btn btn-primary">Conhecer Serviços</a>
+                    <a href="#sobre" class="btn btn-secondary">Saiba Mais</a>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative wave shape at bottom -->
+        <div class="hero-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="servicos">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="section-subtitle">O Que Eu Faço</span>
+                <h2 class="section-title">Especialidades Terapêuticas</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Tratamentos minuciosamente desenvolvidos para atender as necessidades individuais de cada corpo, promovendo saúde física e mental.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Bambuterapia Card -->
+                <div class="service-card fade-in" style="--order: 1;">
+                    <div class="service-img-wrapper">
+                        <img src="assets/bambuterapia.png" alt="Sessão de Bambuterapia" class="service-img">
+                        <div class="service-tag">Popular</div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-card-title">Bambuterapia</h3>
+                        <p class="service-card-text">Massagem realizada com bastões de bambu de diferentes tamanhos, atuando como um prolongador dos dedos da terapeuta.</p>
+                        <ul class="service-features">
+                            <li><span class="bullet">✓</span> Reduz a celulite e gordura localizada</li>
+                            <li><span class="bullet">✓</span> Excelente drenagem linfática natural</li>
+                            <li><span class="bullet">✓</span> Alívio profundo de tensões musculares</li>
+                        </ul>
+                        <button class="btn btn-outline open-modal-btn" data-modal="modal-bambue">Saber Mais</button>
+                    </div>
+                </div>
+
+                <!-- Massoterapia Card -->
+                <div class="service-card fade-in" style="--order: 2;">
+                    <div class="service-img-wrapper">
+                        <img src="assets/massoterapia.png" alt="Sessão de Massoterapia" class="service-img">
+                        <div class="service-tag">Essencial</div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-card-title">Massoterapia</h3>
+                        <p class="service-card-text">Combinação de manobras manuais intensas e suaves que combatem a dor e o cansaço do dia a dia de forma global.</p>
+                        <ul class="service-features">
+                            <li><span class="bullet">✓</span> Relaxamento físico e mental completo</li>
+                            <li><span class="bullet">✓</span> Melhora imediata da circulação sanguínea</li>
+                            <li><span class="bullet">✓</span> Estimula a produção de serotonina</li>
+                        </ul>
+                        <button class="btn btn-outline open-modal-btn" data-modal="modal-masso">Saber Mais</button>
+                    </div>
+                </div>
+
+                <!-- Ventosaterapia Card -->
+                <div class="service-card fade-in" style="--order: 3;">
+                    <div class="service-img-wrapper">
+                        <img src="assets/ventosaterapia.png" alt="Sessão de Ventosaterapia" class="service-img">
+                        <div class="service-tag">Desintoxicante</div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-card-title">Ventosaterapia</h3>
+                        <p class="service-card-text">Aplicação de ventosas que criam vácuo sobre a pele, promovendo uma succção que ativa a circulação e libera toxinas.</p>
+                        <ul class="service-features">
+                            <li><span class="bullet">✓</span> Liberação miofascial profunda</li>
+                            <li><span class="bullet">✓</span> Alívio rápido de pontos de gatilho (dor)</li>
+                            <li><span class="bullet">✓</span> Fortalecimento do sistema imunológico</li>
+                        </ul>
+                        <button class="btn btn-outline open-modal-btn" data-modal="modal-ventosa">Saber Mais</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals for Service Details -->
+    <!-- Bambuterapia Modal -->
+    <div class="modal" id="modal-bambue" role="dialog" aria-hidden="true">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar Modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-badge">Terapia Corporal</span>
+                <h3 class="modal-title">Bambuterapia</h3>
+            </div>
+            <div class="modal-body">
+                <p>A <strong>Bambuterapia</strong> é uma técnica de origem francesa que une os benefícios da massagem relaxante com a modelagem corporal. Utiliza bambus especialmente lixados e tratados para se adaptarem aos contornos do corpo humano.</p>
+                
+                <h4 class="modal-subtitle">Principais Benefícios</h4>
+                <ul class="modal-benefits-list">
+                    <li><strong>Drenagem Linfática:</strong> Ajuda a desinchar o corpo de forma rápida e natural.</li>
+                    <li><strong>Redução de Medidas:</strong> A fricção suave ajuda a reorganizar as células adiposas.</li>
+                    <li><strong>Modelagem Corporal:</strong> Excelente para coxas, glúteos e abdômen.</li>
+                    <li><strong>Estímulo Circulatório:</strong> Vasodilatação promovida pelo estímulo mecânico do bambu.</li>
+                    <li><strong>Relaxamento Profundo:</strong> Ideal para quem busca desestressar com intensidade.</li>
+                </ul>
+
+                <div class="modal-footer-info">
+                    <p><strong>Duração recomendada:</strong> 60 a 90 minutos por sessão.</p>
+                    <p><strong>Investimento:</strong> Consulta sob agendamento / orçamento personalizado.</p>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <a href="#agendamento" class="btn btn-primary modal-book-btn" data-service="Bambuterapia">Solicitar Orçamento</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Massoterapia Modal -->
+    <div class="modal" id="modal-masso" role="dialog" aria-hidden="true">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar Modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-badge">Saúde & Bem-Estar</span>
+                <h3 class="modal-title">Massoterapia</h3>
+            </div>
+            <div class="modal-body">
+                <p>A <strong>Massoterapia</strong> engloba diversas manobras de deslizamento, amassamento e pressões corporais. É o tratamento ideal para combater a fadiga acumulada, dores nas costas decorrentes de má postura e estresse emocional grave.</p>
+                
+                <h4 class="modal-subtitle">Principais Benefícios</h4>
+                <ul class="modal-benefits-list">
+                    <li><strong>Alívio do Estresse:</strong> Reduz os níveis corporais de cortisol (hormônio do estresse).</li>
+                    <li><strong>Adeus Dores Musculares:</strong> Desfaz nós de tensão acumulados no pescoço, ombros e lombar.</li>
+                    <li><strong>Melhora do Sono:</strong> Proporciona noites de sono mais tranquilas e restauradoras.</li>
+                    <li><strong>Flexibilidade Ampliada:</strong> Alonga e solta os músculos tensionados.</li>
+                    <li><strong>Estímulo do Sistema Linfático:</strong> Auxilia na eliminação natural de resíduos corporais.</li>
+                </ul>
+
+                <div class="modal-footer-info">
+                    <p><strong>Duração recomendada:</strong> 50 a 80 minutos por sessão.</p>
+                    <p><strong>Investimento:</strong> Consulta sob agendamento / orçamento personalizado.</p>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <a href="#agendamento" class="btn btn-primary modal-book-btn" data-service="Massoterapia">Solicitar Orçamento</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ventosaterapia Modal -->
+    <div class="modal" id="modal-ventosa" role="dialog" aria-hidden="true">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar Modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-badge">Terapia Integrativa</span>
+                <h3 class="modal-title">Ventosaterapia</h3>
+            </div>
+            <div class="modal-body">
+                <p>A <strong>Ventosaterapia</strong> é uma técnica milenar da Medicina Tradicional Chinesa que utiliza ventosas de acrílico ou vidro. Ao criar vácuo sobre os tecidos musculares, ela traciona a pele e as fascias corporais, gerando um poderoso afluxo de sangue renovado no local.</p>
+                
+                <h4 class="modal-subtitle">Principais Benefícios</h4>
+                <ul class="modal-benefits-list">
+                    <li><strong>Liberação Miofascial:</strong> Solta as fáscias que envolvem os músculos, aliviando rigidez crônica.</li>
+                    <li><strong>Oxigenação Tecidual:</strong> Aumento expressivo da circulação local e regeneração acelerada de fibras musculares.</li>
+                    <li><strong>Desintoxicação:</strong> Ativa a drenagem linfática e eliminação de resíduos metabólicos.</li>
+                    <li><strong>Alívio Imediato da Dor:</strong> Altamente recomendada para atletas pós-treino e pessoas com dores persistentes.</li>
+                    <li><strong>Equilíbrio Energético:</strong> Desbloqueia os canais energéticos corporais fundamentais.</li>
+                </ul>
+
+                <div class="modal-footer-info">
+                    <p><strong>Duração recomendada:</strong> 40 a 60 minutos por sessão.</p>
+                    <p><strong>Investimento:</strong> Consulta sob agendamento / orçamento personalizado.</p>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <a href="#agendamento" class="btn btn-primary modal-book-btn" data-service="Ventosaterapia">Solicitar Orçamento</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section" id="sobre">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-img-container fade-in">
+                    <div class="about-img-frame">
+                        <img src="assets/joice_original.jpg" alt="Joice Brito Massoterapeuta" class="about-img profile-home-img">
+                    </div>
+                </div>
+                <div class="about-content fade-in-up">
+                    <span class="section-subtitle text-left">A Profissional por trás do toque</span>
+                    <h2 class="section-title text-left">Joice Brito</h2>
+                    <div class="section-divider text-left"></div>
+                    <p class="about-paragraph text-highlight">Olá, sou a Joice Brito. Meu propósito é levar o reequilíbrio físico, alívio de dores e relaxamento profundo diretamente ao conforto e privacidade do seu lar.</p>
+                    <p class="about-paragraph">Com formação especializada nas técnicas de Bambuterapia, Massoterapia e Ventosaterapia, atuo exclusivamente com <strong>atendimento personalizado a domicílio (Home Care)</strong> em Salvador e região. Sei que a rotina moderna é exaustiva e que o tempo é precioso; por isso, criei um serviço que elimina o estresse do trânsito, estacionamentos e salas de espera de clínicas.</p>
+                    <p class="about-paragraph">Eu levo toda a estrutura profissional necessária: maca premium ultra confortável, toalhas higienizadas, óleos aromáticos e trilha sonora relaxante. Você só precisa abrir a porta e se permitir vivenciar uma experiência completa de SPA sem precisar sair de casa.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Personalizado</span>
+                        </div>
+                       
+                        <div class="stat-item">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Técnicas Foco</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Benefits Section -->
+    <section class="benefits-section" id="diferenciais">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="section-subtitle">Diferenciais Clave</span>
+                <h2 class="section-title">Por Que Cuidar de Você Comigo?</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="benefits-grid">
+                <!-- Benefit 1 -->
+                <div class="benefit-card fade-in" style="--order: 1;">
+                    <div class="benefit-icon-wrapper">
+                        <!-- Custom Spa/Hands SVG Icon -->
+                        <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-card-title">Atendimento Personalizado</h3>
+                    <p class="benefit-card-text">Cada sessão começa com uma breve conversa avaliativa para entender as suas demandas físicas e emocionais do momento.</p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="benefit-card fade-in" style="--order: 2;">
+                    <div class="benefit-icon-wrapper">
+                        <!-- Custom Room/Relax SVG Icon -->
+                        <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-card-title">SPA Terapêutico em Casa</h3>
+                    <p class="benefit-card-text">Transformamos qualquer cômodo do seu lar em um verdadeiro templo de relaxamento com musicoterapia, óleos essenciais e toalhas aquecidas.</p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="benefit-card fade-in" style="--order: 3;">
+                    <div class="benefit-icon-wrapper">
+                        <!-- Custom Products SVG Icon -->
+                        <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-card-title">Óleos & Cremes Nobres</h3>
+                    <p class="benefit-card-text">Utilização exclusiva de produtos hipoalergênicos de base vegetal enriquecidos com óleos essenciais terapêuticos.</p>
+                </div>
+
+                <!-- Benefit 4 -->
+                <div class="benefit-card fade-in" style="--order: 4;">
+                    <div class="benefit-icon-wrapper">
+                        <!-- Custom Health SVG Icon -->
+                        <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-card-title">Técnicas Comprovadas</h3>
+                    <p class="benefit-card-text">Foco na anatomia e fisiologia do relaxamento, garantindo que cada toque atinja o músculo e a fáscia de forma eficaz e segura.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="depoimentos">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="section-subtitle">A Opinião dos Clientes</span>
+                <h2 class="section-title">Depoimentos Reais</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <!-- Custom Testimonial Carousel -->
+            <div class="testimonials-slider-container fade-in">
+                <div class="testimonials-track" id="testimonialTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-quote">“</div>
+                        <p class="testimonial-text">A massoterapia com a Joice salvou minha lombar. Como trabalho o dia inteiro sentada, vivia com dores insuportáveis. O atendimento é extremamente atencioso, e ela tem mãos de fada. Super recomendo!</p>
+                        <div class="testimonial-client">
+                            <div class="client-info">
+                                <h4 class="client-name">Mariana Vasconcelos</h4>
+                                <span class="client-role">Amiga</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-quote">“</div>
+                        <p class="testimonial-text">Fiz a sessão de Bambuterapia e fiquei impressionada como desinchou o meu corpo e modelou as pernas logo na primeira vez. Sem contar a paz daquele ambiente. Uma hora preciosa na semana!</p>
+                        <div class="testimonial-client">
+                            <div class="client-info">
+                                <h4 class="client-name">Camila Nogueira</h4>
+                                <span class="client-role">Nutricionista</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-quote">“</div>
+                        <p class="testimonial-text">A Ventosaterapia alivia todas as dores musculares pós-treino intenso. Sou atleta amador de crossfit e as sessões da Joice aceleram muito minha recuperação muscular. Profissional excelente.</p>
+                        <div class="testimonial-client">
+                            <div class="client-info">
+                                <h4 class="client-name">Rodrigo Pinheiro</h4>
+                                <span class="client-role">Atleta Amador</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="control-btn prev-btn" id="prevBtn" aria-label="Depoimento Anterior">&larr;</button>
+                    <div class="slider-dots" id="sliderDots">
+                        <!-- Dots will be generated by JS -->
+                    </div>
+                    <button class="control-btn next-btn" id="nextBtn" aria-label="Próximo Depoimento">&rarr;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment & Contact Section -->
+    <section class="booking-section" id="agendamento">
+        <div class="container">
+            <div class="booking-grid">
+                
+                <!-- Contact info card -->
+                <div class="booking-info-card fade-in">
+                    <span class="section-subtitle text-left" style="color: rgba(255,255,255,0.8);">Agende com Facilidade</span>
+                    <h2 class="booking-info-title">Vamos Cuidar de Você?</h2>
+                    <p class="booking-info-text">Preencha o formulário ao lado para solicitar seu agendamento sob orçamento. O sistema gerará um link direto de WhatsApp com todos os seus dados já preenchidos. É só clicar e me enviar para finalizarmos rapidamente!</p>
+                    
+                    <div class="contact-details">
+                        <!-- Detail Phone -->
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div class="detail-text">
+                                <span class="detail-label">WhatsApp</span>
+                                <a href="https://wa.me/5571999468210" class="detail-val" target="_blank">(71) 99946-8210</a>
+                            </div>
+                        </div>
+
+                        <!-- Detail Location -->
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div class="detail-text">
+                                <span class="detail-label">Localização</span>
+                                <span class="detail-val">Salvador e Região, Bahia (Espaço Físico & Home Care)</span>
+                            </div>
+                        </div>
+
+                        <!-- Detail Hours -->
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                            </div>
+                            <div class="detail-text">
+                                <span class="detail-label">Horários</span>
+                                <span class="detail-val">Segunda a Sexta: 08h às 20h<br>Sábado: 08h às 14h</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking form -->
+                <div class="booking-form-wrapper fade-in-up">
+                    <form id="bookingForm" class="booking-form">
+                        <h3 class="form-title">Solicitar Consulta</h3>
+                        
+                        <div class="form-group">
+                            <label for="userName">Seu Nome Completo *</label>
+                            <input type="text" id="userName" name="name" required placeholder="Ex: Maria Silva">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="userPhone">WhatsApp / Telefone *</label>
+                                <input type="tel" id="userPhone" name="phone" required placeholder="Ex: (71) 99999-9999">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="userServices">Serviço Desejado *</label>
+                                <select id="userServices" name="service" required>
+                                    <option value="" disabled selected>Selecione um serviço</option>
+                                    <option value="Bambuterapia">Bambuterapia</option>
+                                    <option value="Massoterapia">Massoterapia</option>
+                                    <option value="Ventosaterapia">Ventosaterapia</option>
+                                    <option value="Combinação / Outros">Combinação de Técnicas</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="userDate">Data Preferencial *</label>
+                                <input type="date" id="userDate" name="date" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="userPeriod">Melhor Período *</label>
+                                <select id="userPeriod" name="period" required>
+                                    <option value="" disabled selected>Selecione o turno</option>
+                                    <option value="Manhã (08h às 12h)">Manhã</option>
+                                    <option value="Tarde (12h às 18h)">Tarde</option>
+                                    <option value="Noite (18h às 20h)">Noite</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userMessage">Queixas principais ou Observações</label>
+                            <textarea id="userMessage" name="message" rows="3" placeholder="Ex: Sinto muitas dores nos ombros e pescoço devido ao estresse..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Agendar via WhatsApp</button>
+                        <p class="form-tip">* Seus dados serão estruturados em uma mensagem do WhatsApp de forma totalmente segura.</p>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo logo-img-wrapper">
+                    <img src="assets/logo.jpg" alt="Joice Brito Massoterapeuta" class="footer-logo">
+                </a>
+                <p class="footer-desc">.</p>
+                <div class="social-links">
+                    <!-- Instagram -->
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram de Joice Brito">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4 class="footer-title">Links Rápidos</h4>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#sobre">Sobre Mim</a></li>
+                    <li><a href="#diferenciais">Diferenciais</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-services">
+                <h4 class="footer-title">Nossos Serviços</h4>
+                <ul>
+                    <li><a href="#servicos">Bambuterapia</a></li>
+                    <li><a href="#servicos">Massoterapia</a></li>
+                    <li><a href="#servicos">Ventosaterapia</a></li>
+                    <li><a href="#servicos">Liberação Miofascial</a></li>
+                    <li><a href="#servicos">Massagem Relaxante</a></li>
+                </ul>
+            </div>
+        </div>
+    
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
